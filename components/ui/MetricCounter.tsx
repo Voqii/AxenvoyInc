@@ -49,7 +49,7 @@ export default function MetricCounter({ metric, index }: MetricCounterProps) {
         <div className="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent" />
       </div>
       
-      <p className="mt-4 text-lg text-navy-600 dark:text-navy-300 font-medium">
+      <p className="mt-4 text-lg text-navy-300 font-medium">
         {metric.label}
       </p>
     </motion.div>

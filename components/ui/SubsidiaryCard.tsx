@@ -56,22 +56,33 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
             </p>
           </div>
 
-          <div className="mt-6 flex items-center text-gold-600 dark:text-gold-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300">
-            Explore
-            <svg 
-              className="w-4 h-4 ml-2" 
-              fill="none" 
-              viewBox="0 0 24 24" 
-              stroke="currentColor"
+          {subsidiary.link === null ? (
+            <div className="mt-6 text-navy-400 dark:text-navy-500 font-medium text-sm">
+              Coming Soon
+            </div>
+          ) : (
+            <a 
+              href={subsidiary.link} 
+              target={subsidiary.link?.startsWith('http') ? '_blank' : '_self'}
+              rel={subsidiary.link?.startsWith('http') ? 'noopener noreferrer' : undefined}
+              className="mt-6 flex items-center text-gold-600 dark:text-gold-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300"
             >
-              <path 
-                strokeLinecap="round" 
-                strokeLinejoin="round" 
-                strokeWidth={2} 
-                d="M17 8l4 4m0 0l-4 4m4-4H3" 
-              />
-            </svg>
-          </div>
+              {subsidiary.link === '#' ? 'Learn More' : 'Explore'}
+              <svg 
+                className="w-4 h-4 ml-2" 
+                fill="none" 
+                viewBox="0 0 24 24" 
+                stroke="currentColor"
+              >
+                <path 
+                  strokeLinecap="round" 
+                  strokeLinejoin="round" 
+                  strokeWidth={2} 
+                  d="M17 8l4 4m0 0l-4 4m4-4H3" 
+                />
+              </svg>
+            </a>
+          )}
         </div>
       </div>
     </motion.div>

@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-mesh opacity-40" />
       
       <div className="absolute inset-0 overflow-hidden">
-        {mounted && [...Array(20)].map((_, i) => {
+        {mounted && [...Array(26)].map((_, i) => {
           const randomX = Math.random() * window.innerWidth
           const randomY = Math.random() * window.innerHeight
           const randomEndY = Math.random() * window.innerHeight
@@ -24,7 +24,7 @@ export default function Hero() {
           return (
             <motion.div
               key={i}
-              className="absolute w-2 h-2 bg-gold-400 rounded-full opacity-20"
+              className="absolute w-2 h-2 bg-gold-400 rounded-full opacity-30"
               initial={{
                 x: randomX,
                 y: randomY,
@@ -44,9 +44,9 @@ export default function Hero() {
       </div>
 
       <div className="absolute inset-0">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float" />
         <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-navy-400 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" style={{ animationDelay: '2s' }} />
-        <div className="absolute bottom-1/4 left-1/2 w-96 h-96 bg-gold-600 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" style={{ animationDelay: '4s' }} />
+        <div className="absolute bottom-1/4 left-1/2 w-96 h-96 bg-gold-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float" style={{ animationDelay: '4s' }} />
       </div>
 
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#0d2f5d11_1px,transparent_1px),linear-gradient(to_bottom,#0d2f5d11_1px,transparent_1px)] bg-[size:4rem_4rem]" />
@@ -91,8 +91,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="text-xl md:text-2xl text-navy-200 max-w-3xl mx-auto mb-12 leading-relaxed"
         >
-          Strategic holdings spanning multiple industries, unified by excellence.
-          Built by craftsmen, scaled by systems.
+          Axiom and Envoi—a reconciliation between the Affirmative Truth and the Quintessential End.
         </motion.p>
 
         <motion.div

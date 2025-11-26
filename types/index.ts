@@ -6,7 +6,7 @@ export interface Subsidiary {
   description: string
   logo: string
   color: string
-  link?: string
+  link?: string | null
 }
 
 export interface CoreValue {
