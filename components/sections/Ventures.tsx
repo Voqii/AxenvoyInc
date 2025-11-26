@@ -13,7 +13,7 @@ const subsidiaries: Subsidiary[] = [
     description: 'Multi-disciplinary studio combining woodworking, graphic design, systems engineering, and software development. Personal brand honoring legacy through systematic excellence.',
     logo: '🛠️',
     color: '#910702',
-    link: 'https://lepine.biz',
+    link: '/ventures/studio-lepine',
   },
   {
     id: '2',
@@ -23,17 +23,17 @@ const subsidiaries: Subsidiary[] = [
     description: 'Comprehensive FSM platform purpose-built for window cleaning and expanding to multi-trade verticals. React web, Swift iOS, Android, powered by Supabase. Replacing expensive solutions with craftsman-grade software.',
     logo: '🔧',
     color: '#0d2f5d',
-    link: '#',
+    link: '/ventures/sergio',
   },
   {
     id: '3',
-    name: 'AxionDark',
+    name: 'Axion Dark',
     tagline: 'Computing Belongs on the Ground',
     industry: 'OFF-GRID INFRASTRUCTURE',
     description: 'Physical datacenter infrastructure built on Saskatchewan\'s solar strip. Pursuing world\'s first fully off-grid datacenter operations with complete energy independence and zero cloud dependency.',
     logo: '⚡',
     color: '#2d4a75',
-    link: null,
+    link: '/ventures/axion-dark',
   },
 ]
 
