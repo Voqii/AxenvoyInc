@@ -1,0 +1,39 @@
+{
+  "name": "axenvoyinc",
+  "version": "1.0.0",
+  "description": "Umbrella holding company showcasing serial entrepreneurial ventures",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "framer-motion": "^11.15.0",
+    "next": "^15.0.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^19.0.1",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^15.5.6",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Voqii/AxenvoyInc.git"
+  },
+  "keywords": [
+    "holding-company",
+    "portfolio",
+    "ventures"
+  ],
+  "author": "",
+  "license": "ISC"
+}
