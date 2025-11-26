@@ -52,10 +52,10 @@ export default function StudioLepinePage() {
             >
               <section>
                 <h2 className="text-3xl font-display font-bold text-white mb-6">The Philosophy</h2>
-                <p className="text-lg text-navy-200 leading-relaxed mb-4">
+                <p className="text-lg text-slate-200 leading-relaxed mb-4">
                   Studio Lepine represents a deliberate rejection of hyper-specialization. In an era where everyone is forced into narrow vertical expertise, Studio Lepine operates horizontally—combining woodworking, graphic design, systems engineering, and software development under a unified approach: excellence is learned and earned, not bought and paid for.
                 </p>
-                <p className="text-lg text-navy-200 leading-relaxed">
+                <p className="text-lg text-slate-200 leading-relaxed">
                   Named in honor of a legacy that began with tools in hand and problems to solve, Studio Lepine carries forward a craftsman&apos;s ethos into digital infrastructure. The studio doesn&apos;t distinguish between physical and digital craft—both require the same commitment to systematic mastery, attention to detail, and long-term thinking.
                 </p>
               </section>
@@ -72,7 +72,7 @@ export default function StudioLepinePage() {
                     className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20"
                   >
                     <h3 className="text-xl font-bold text-white mb-2">Physical Craft</h3>
-                    <p className="text-navy-200 leading-relaxed">
+                    <p className="text-slate-200 leading-relaxed">
                       Woodworking and fabrication with an emphasis on joinery, material selection, and durability. Projects prioritize longevity over trends, using traditional techniques combined with modern precision tooling.
                     </p>
                   </motion.div>
@@ -84,7 +84,7 @@ export default function StudioLepinePage() {
                     className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20"
                   >
                     <h3 className="text-xl font-bold text-white mb-2">Visual Systems</h3>
-                    <p className="text-navy-200 leading-relaxed">
+                    <p className="text-slate-200 leading-relaxed">
                       Graphic design and brand identity work built on typography, color theory, and information hierarchy. Design decisions driven by function and clarity, not aesthetics divorced from purpose.
                     </p>
                   </motion.div>
@@ -96,7 +96,7 @@ export default function StudioLepinePage() {
                     className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20"
                   >
                     <h3 className="text-xl font-bold text-white mb-2">Software Development</h3>
-                    <p className="text-navy-200 leading-relaxed">
+                    <p className="text-slate-200 leading-relaxed">
                       Full-stack web applications, native mobile development (Swift, Kotlin), and backend architecture. Code written with the same attention to craft as physical work—systematic, documented, maintainable.
                     </p>
                   </motion.div>
@@ -108,7 +108,7 @@ export default function StudioLepinePage() {
                     className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20"
                   >
                     <h3 className="text-xl font-bold text-white mb-2">Systems Engineering</h3>
-                    <p className="text-navy-200 leading-relaxed">
+                    <p className="text-slate-200 leading-relaxed">
                       Infrastructure design, workflow automation, and process optimization. Applying engineering discipline to eliminate waste, reduce friction, and compound efficiency over time.
                     </p>
                   </motion.div>
@@ -117,13 +117,13 @@ export default function StudioLepinePage() {
 
               <section>
                 <h2 className="text-3xl font-display font-bold text-white mb-6">Approach</h2>
-<p className="text-lg text-navy-200 leading-relaxed mb-4">
+<p className="text-lg text-slate-200 leading-relaxed mb-4">
                   Studio Lepine doesn&apos;t take shortcuts. Whether building furniture, designing brand systems, or writing software, the methodology remains consistent: understand the problem completely, design for longevity, execute with precision, document thoroughly.
                 </p>
-                <p className="text-lg text-navy-200 leading-relaxed mb-4">
+                <p className="text-lg text-slate-200 leading-relaxed mb-4">
                   Projects are evaluated against a single standard: Will this survive its creator? Physical pieces built to last decades. Software architected for maintainability by future developers. Design systems that remain coherent as brands evolve.
                 </p>
-                <p className="text-lg text-navy-200 leading-relaxed">
+                <p className="text-lg text-slate-200 leading-relaxed">
                   The studio operates on fixed-scope engagements with transparent pricing. No retainers, no ambiguous &quot;discovery phases,&quot; no scope creep. Clear deliverables, clear timelines, clear costs.
                 </p>
               </section>
@@ -146,14 +146,14 @@ export default function StudioLepinePage() {
                       transition={{ duration: 0.5, delay: 1.0 + index * 0.05 }}
                       className="p-4 rounded-lg bg-navy-800/50 border border-navy-700 hover:border-gold-500/50 transition-colors duration-300"
                     >
-                      <p className="text-navy-200">{service}</p>
+                      <p className="text-slate-200">{service}</p>
                     </motion.div>
                   ))}
                 </div>
               </section>
 
               <section className="pt-8 border-t border-navy-700">
-                <p className="text-lg text-navy-200 leading-relaxed mb-6">
+                <p className="text-lg text-slate-200 leading-relaxed mb-6">
                   <span className="font-semibold text-white">Availability:</span> Limited project capacity maintained intentionally. Studio Lepine prioritizes depth of execution over breadth of simultaneous commitments.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

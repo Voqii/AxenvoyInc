@@ -52,7 +52,7 @@ export default function AxionDarkPage() {
             >
               <section>
                 <h2 className="text-3xl font-display font-bold text-white mb-6">The Vision</h2>
-                <p className="text-lg text-navy-200 leading-relaxed">
+                <p className="text-lg text-slate-200 leading-relaxed">
                   Axion Dark represents a fundamental rejection of cloud dependency. By building physical datacenter infrastructure with full energy independence, we&apos;re creating compute capacity that exists outside recurring extraction models. Our phased approach progresses from foundational storage to GPU-dense HPC clusters capable of AI training, scientific computing, and institutional-grade workloads—all powered by solar integration and off-grid capability.
                 </p>
               </section>
@@ -79,7 +79,7 @@ export default function AxionDarkPage() {
                       <svg className="w-6 h-6 text-gold-500 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                       </svg>
-                      <span className="text-lg text-navy-200">{principle}</span>
+                      <span className="text-lg text-slate-200">{principle}</span>
                     </motion.li>
                   ))}
                 </ul>
@@ -102,7 +102,7 @@ export default function AxionDarkPage() {
                       transition={{ duration: 0.5, delay: 0.8 + index * 0.1 }}
                       className="p-4 rounded-lg bg-navy-800/50 border border-navy-700 hover:border-gold-500/50 transition-colors duration-300"
                     >
-                      <p className="text-navy-200">{target}</p>
+                      <p className="text-slate-200">{target}</p>
                     </motion.div>
                   ))}
                 </div>

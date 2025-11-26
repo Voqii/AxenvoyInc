@@ -52,17 +52,17 @@ export default function SergioPage() {
             >
               <section>
                 <h2 className="text-3xl font-display font-bold text-white mb-6">The Problem</h2>
-                <p className="text-lg text-navy-200 leading-relaxed mb-4">
+                <p className="text-lg text-slate-200 leading-relaxed mb-4">
                   Field service businesses—window cleaners, contractors, trades—are held hostage by subscription software charging $300-500/month for features they don&apos;t need and workflows that don&apos;t match how they actually work. These platforms are built by software companies who&apos;ve never worn a tool belt, never run a route, never invoiced from a ladder.
                 </p>
-                <p className="text-lg text-navy-200 leading-relaxed">
+                <p className="text-lg text-slate-200 leading-relaxed">
                   Sergio exists because the founder spent 15 years in the window cleaning industry and got sick of paying Jobber&apos;s fees for software that fought against his workflow instead of supporting it.
                 </p>
               </section>
 
               <section>
                 <h2 className="text-3xl font-display font-bold text-white mb-6">The Solution</h2>
-                <p className="text-lg text-navy-200 leading-relaxed mb-6">
+                <p className="text-lg text-slate-200 leading-relaxed mb-6">
                   Sergio is a comprehensive FSM platform built from ground truth—starting with window cleaning and expanding to multi-trade verticals. Every feature exists because it solved a real problem in actual field operations.
                 </p>
 
@@ -71,13 +71,13 @@ export default function SergioPage() {
                 </h3>
                 <div className="space-y-4 mb-6">
                   <div className="p-4 rounded-lg bg-navy-800/50 border border-navy-700">
-                    <p className="text-navy-200"><span className="font-semibold text-white">Web application:</span> Full dashboard for office management, scheduling, invoicing</p>
+                    <p className="text-slate-200"><span className="font-semibold text-white">Web application:</span> Full dashboard for office management, scheduling, invoicing</p>
                   </div>
                   <div className="p-4 rounded-lg bg-navy-800/50 border border-navy-700">
-                    <p className="text-navy-200"><span className="font-semibold text-white">Native iOS app:</span> Built in Swift with offline-first architecture, home screen widgets, CarPlay integration for navigation</p>
+                    <p className="text-slate-200"><span className="font-semibold text-white">Native iOS app:</span> Built in Swift with offline-first architecture, home screen widgets, CarPlay integration for navigation</p>
                   </div>
                   <div className="p-4 rounded-lg bg-navy-800/50 border border-navy-700">
-                    <p className="text-navy-200"><span className="font-semibold text-white">Native Android app:</span> Kotlin + Jetpack Compose with geofencing, automatic invoice generation, turn-by-turn navigation with voice guidance</p>
+                    <p className="text-slate-200"><span className="font-semibold text-white">Native Android app:</span> Kotlin + Jetpack Compose with geofencing, automatic invoice generation, turn-by-turn navigation with voice guidance</p>
                   </div>
                 </div>
 
@@ -103,13 +103,13 @@ export default function SergioPage() {
                       <svg className="w-5 h-5 text-gold-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
-                      <span className="text-navy-200 text-sm">{capability}</span>
+                      <span className="text-slate-200 text-sm">{capability}</span>
                     </motion.li>
                   ))}
                 </ul>
 
                 <h3 className="text-2xl font-display font-bold text-white mb-4">Security & Enterprise Features</h3>
-                <p className="text-navy-200 leading-relaxed mb-4">
+                <p className="text-slate-200 leading-relaxed mb-4">
                   7-layer authentication system with tenant isolation, biometric authentication on mobile (fingerprint/face), row-level security ensuring complete data separation between companies, 30-minute inactivity timeout with tamper-resistant session management, hardware-backed AES256 encryption on mobile devices, granular role-based access control (19 distinct permissions), complete audit logging for compliance.
                 </p>
               </section>
@@ -121,25 +121,25 @@ export default function SergioPage() {
                 <div className="space-y-4">
                   <div className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20">
                     <h4 className="font-bold text-white mb-2">Built by someone who&apos;s actually done the work</h4>
-                    <p className="text-navy-200 text-sm leading-relaxed">
+                    <p className="text-slate-200 text-sm leading-relaxed">
                       The route optimization understands that you can&apos;t just draw straight lines between jobs—you need to account for equipment loading, site-specific access requirements, and the reality that some buildings take longer than the schedule suggests.
                     </p>
                   </div>
                   <div className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20">
                     <h4 className="font-bold text-white mb-2">Offline-first is non-negotiable</h4>
-                    <p className="text-navy-200 text-sm leading-relaxed">
+                    <p className="text-slate-200 text-sm leading-relaxed">
                       Field technicians work in areas with spotty coverage. Sergio&apos;s mobile apps function completely offline, syncing automatically when connectivity returns. This isn&apos;t a feature—it&apos;s fundamental architecture.
                     </p>
                   </div>
                   <div className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20">
                     <h4 className="font-bold text-white mb-2">Native mobile, not web wrappers</h4>
-                    <p className="text-navy-200 text-sm leading-relaxed">
+                    <p className="text-slate-200 text-sm leading-relaxed">
                       Real iOS and Android apps built with platform-native tools for performance, battery efficiency, and integration with device capabilities (CarPlay, biometrics, background location).
                     </p>
                   </div>
                   <div className="p-6 rounded-xl bg-gradient-to-br from-navy-800/80 to-navy-900/80 border border-gold-500/20">
                     <h4 className="font-bold text-white mb-2">Price transparency</h4>
-                    <p className="text-navy-200 text-sm leading-relaxed">
+                    <p className="text-slate-200 text-sm leading-relaxed">
                       No hidden fees, no surprise charges. Subscription tiers are straightforward and scale with business size, not arbitrary &quot;enterprise&quot; pricing that forces upgrade calls.
                     </p>
                   </div>
@@ -148,17 +148,17 @@ export default function SergioPage() {
 
               <section className="pt-8 border-t border-navy-700">
                 <h2 className="text-2xl font-display font-bold text-white mb-4">Current Status</h2>
-                <p className="text-navy-200 leading-relaxed mb-4">
+                <p className="text-slate-200 leading-relaxed mb-4">
                   Active development across all platforms. iOS app targeting App Store release Q4 2025. Android app in final testing. Web platform in production serving pilot customers. Built as a bootstrapped alternative to venture-backed FSM incumbents—prioritizing sustainable business model over growth-at-all-costs.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-lg bg-navy-800/50 border border-navy-700">
                     <p className="text-sm text-navy-400 mb-1">Platform</p>
-                    <p className="text-navy-200">React + Next.js (web), Swift/SwiftUI (iOS), Kotlin + Jetpack Compose (Android), Supabase (backend)</p>
+                    <p className="text-slate-200">React + Next.js (web), Swift/SwiftUI (iOS), Kotlin + Jetpack Compose (Android), Supabase (backend)</p>
                   </div>
                   <div className="p-4 rounded-lg bg-navy-800/50 border border-navy-700">
                     <p className="text-sm text-navy-400 mb-1">Industries</p>
-                    <p className="text-navy-200">Window cleaning (primary), expanding to additional trade verticals</p>
+                    <p className="text-slate-200">Window cleaning (primary), expanding to additional trade verticals</p>
                   </div>
                 </div>
               </section>
