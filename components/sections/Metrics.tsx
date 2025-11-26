@@ -17,8 +17,8 @@ const metrics: Metric[] = [
   },
   {
     id: '3',
-    value: '50',
-    label: 'Years Combined Experience',
+    value: '15',
+    label: 'Years Of Experience',
     suffix: '+',
   },
   {
