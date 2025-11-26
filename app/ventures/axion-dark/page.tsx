@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import Link from 'next/link'
 
-export default function Axion DarkPage() {
+export default function AxionDarkPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#B91C1C11_1px,transparent_1px),linear-gradient(to_bottom,#B91C1C11_1px,transparent_1px)] bg-[size:4rem_4rem]" />
