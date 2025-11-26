@@ -1,32 +1,46 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { useState, useEffect } from 'react'
 
 export default function Hero() {
+  const [mounted, setMounted] = useState(false)
+
+  useEffect(() => {
+    setMounted(true)
+  }, [])
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-navy-900">
       <div className="absolute inset-0 bg-gradient-mesh opacity-40" />
       
       <div className="absolute inset-0 overflow-hidden">
-        {[...Array(20)].map((_, i) => (
-          <motion.div
-            key={i}
-            className="absolute w-2 h-2 bg-gold-400 rounded-full opacity-20"
-            initial={{
-              x: Math.random() * window.innerWidth,
-              y: Math.random() * window.innerHeight,
-            }}
-            animate={{
-              y: [null, Math.random() * window.innerHeight],
-              x: [null, Math.random() * window.innerWidth],
-            }}
-            transition={{
-              duration: Math.random() * 10 + 10,
-              repeat: Infinity,
-              repeatType: 'reverse',
-            }}
-          />
-        ))}
+        {mounted && [...Array(20)].map((_, i) => {
+          const randomX = Math.random() * window.innerWidth
+          const randomY = Math.random() * window.innerHeight
+          const randomEndY = Math.random() * window.innerHeight
+          const randomEndX = Math.random() * window.innerWidth
+          
+          return (
+            <motion.div
+              key={i}
+              className="absolute w-2 h-2 bg-gold-400 rounded-full opacity-20"
+              initial={{
+                x: randomX,
+                y: randomY,
+              }}
+              animate={{
+                y: [null, randomEndY],
+                x: [null, randomEndX],
+              }}
+              transition={{
+                duration: Math.random() * 10 + 10,
+                repeat: Infinity,
+                repeatType: 'reverse',
+              }}
+            />
+          )
+        })}
       </div>
 
       <div className="absolute inset-0">
