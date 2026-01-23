@@ -55,7 +55,7 @@ export default function CareersPage() {
               <section className="p-6 rounded-xl bg-navy-800/50 border border-navy-700">
                 <h2 className="text-2xl font-display font-bold text-white mb-4">That Said...</h2>
                 <p className="text-slate-200 leading-relaxed mb-4">
-                  If you believe in what we&apos;re building—technology that serves people instead of extracting from them, infrastructure that you actually own, and software built by craftsmen rather than committees—we&apos;re always open to a conversation.
+                  If you believe in what we&apos;re building: technology that serves people instead of extracting from them, infrastructure that you actually own, and software built by craftsmen rather than committees. We&apos;re always open to a conversation.
                 </p>
                 <p className="text-slate-200 leading-relaxed">
                   No job postings. No application portals. Just reach out and tell us what you&apos;re about.
