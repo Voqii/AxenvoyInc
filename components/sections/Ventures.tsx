@@ -7,13 +7,13 @@ import type { Subsidiary } from '@/types'
 const subsidiaries: Subsidiary[] = [
   {
     id: '1',
-    name: 'Studio Lepine',
-    tagline: 'Where Craft Meets Systems',
-    industry: 'MULTI-DISCIPLINARY CRAFT',
-    description: 'Multi-disciplinary studio combining woodworking, graphic design, systems engineering, and software development. Personal brand honoring legacy through systematic excellence.',
-    logo: '🛠️',
+    name: 'Frontdoor Support',
+    tagline: 'AI That Actually Knows Your Customers',
+    industry: 'CONVERSATIONAL AI',
+    description: 'Intelligent phone support that learns from every interaction. Custom MCP integrations, two-way action resolution, and AI that treats each customer like a person—not a ticket number.',
+    logo: '🎧',
     color: '#910702',
-    link: '/ventures/studio-lepine',
+    link: '/ventures/frontdoor-support',
   },
   {
     id: '2',
