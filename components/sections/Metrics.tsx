@@ -33,29 +33,10 @@ export default function Metrics() {
     <section className="relative py-32 bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900">
       <div className="absolute inset-0 bg-gradient-radial opacity-20" />
       
-      <div className="absolute inset-0 overflow-hidden">
-        <motion.div
-          animate={{
-            rotate: [0, 360],
-          }}
-          transition={{
-            duration: 60,
-            repeat: Infinity,
-            ease: 'linear',
-          }}
-          className="absolute -top-1/2 -right-1/2 w-full h-full border border-gold-500/10 rounded-full"
-        />
-        <motion.div
-          animate={{
-            rotate: [360, 0],
-          }}
-          transition={{
-            duration: 40,
-            repeat: Infinity,
-            ease: 'linear',
-          }}
-          className="absolute -bottom-1/2 -left-1/2 w-full h-full border border-gold-500/10 rounded-full"
-        />
+      {/* CSS-animated rotating circles - much more performant than Framer Motion */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute -top-1/2 -right-1/2 w-full h-full border border-gold-500/10 rounded-full animate-spin-slow" />
+        <div className="absolute -bottom-1/2 -left-1/2 w-full h-full border border-gold-500/10 rounded-full animate-spin-slow-reverse" />
       </div>
 
       <div className="relative container mx-auto px-6">

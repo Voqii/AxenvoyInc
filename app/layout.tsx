@@ -20,6 +20,10 @@ export const metadata: Metadata = {
   description: 'Strategic holdings spanning multiple industries, unified by excellence. Built by craftsmen, scaled by systems.',
   keywords: ['holding company', 'portfolio', 'ventures', 'innovation', 'entrepreneurship'],
   authors: [{ name: 'Axenvoy' }],
+  icons: {
+    icon: '/Axenvoy Logo.png',
+    apple: '/Axenvoy Logo.png',
+  },
   openGraph: {
     title: 'Axenvoy - Portfolio of Innovation',
     description: 'Strategic holdings spanning multiple industries, unified by excellence.',

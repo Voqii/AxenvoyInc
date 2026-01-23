@@ -58,9 +58,8 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-3">
               <li><a href="#ventures" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Ventures</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">About Us</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Careers</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">News</a></li>
+              <li><a href="/about" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">About Us</a></li>
+              <li><a href="/careers" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Careers</a></li>
             </ul>
           </motion.div>
 
@@ -70,12 +69,11 @@ export default function Footer() {
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <h4 className="text-lg font-semibold mb-4">Resources</h4>
+            <h4 className="text-lg font-semibold mb-4">Legal</h4>
             <ul className="space-y-3">
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Blog</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Case Studies</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Insights</a></li>
-              <li><a href="#" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Press Kit</a></li>
+              <li><a href="/privacy" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Privacy Policy</a></li>
+              <li><a href="/terms" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Terms of Service</a></li>
+              <li><a href="/cookies" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Cookie Policy</a></li>
             </ul>
           </motion.div>
 
@@ -118,9 +116,9 @@ export default function Footer() {
               © {currentYear} Axenvoy. All rights reserved.
             </p>
             <div className="flex gap-6 text-sm">
-              <a href="/privacy" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Privacy Policy</a>
-              <a href="/terms" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Terms of Service</a>
-              <a href="/cookies" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Cookie Policy</a>
+              <a href="/privacy" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Privacy</a>
+              <a href="/terms" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Terms</a>
+              <a href="/cookies" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Cookies</a>
             </div>
           </div>
         </motion.div>

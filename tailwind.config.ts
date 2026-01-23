@@ -60,6 +60,10 @@ const config: Config = {
         'slide-up': 'slideUp 0.6s ease-out forwards',
         'float': 'float 6s ease-in-out infinite',
         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'particle': 'particle 20s ease-in-out infinite alternate',
+        'bounce-slow': 'bounce-slow 2s ease-in-out infinite',
+        'spin-slow': 'spin 60s linear infinite',
+        'spin-slow-reverse': 'spin 40s linear infinite reverse',
       },
       keyframes: {
         fadeIn: {
@@ -73,6 +77,14 @@ const config: Config = {
         float: {
           '0%, 100%': { transform: 'translateY(0px)' },
           '50%': { transform: 'translateY(-20px)' },
+        },
+        particle: {
+          '0%': { transform: 'translate(0, 0)' },
+          '100%': { transform: 'translate(var(--end-x), var(--end-y))' },
+        },
+        'bounce-slow': {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(10px)' },
         },
       },
     },
