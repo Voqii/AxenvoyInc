@@ -91,10 +91,10 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-6 leading-tight"
         >
-          Portfolio of
+          Technology
           <br />
           <span className="bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 bg-clip-text text-transparent">
-            Innovation
+            Without Compromise
           </span>
         </motion.h1>
 

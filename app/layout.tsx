@@ -16,17 +16,17 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Axenvoy - Portfolio of Innovation',
-  description: 'Strategic holdings spanning multiple industries, unified by excellence. Built by craftsmen, scaled by systems.',
-  keywords: ['holding company', 'portfolio', 'ventures', 'innovation', 'entrepreneurship'],
+  title: 'Axenvoy - Technology Without Compromise',
+  description: 'A holding company building technology that serves people. Self-hosting, data sovereignty, and freedom from corporate capture.',
+  keywords: ['holding company', 'self-hosting', 'data sovereignty', 'technology', 'independence'],
   authors: [{ name: 'Axenvoy' }],
   icons: {
     icon: '/Axenvoy Logo.png',
     apple: '/Axenvoy Logo.png',
   },
   openGraph: {
-    title: 'Axenvoy - Portfolio of Innovation',
-    description: 'Strategic holdings spanning multiple industries, unified by excellence.',
+    title: 'Axenvoy - Technology Without Compromise',
+    description: 'A holding company building technology that serves people. Self-hosting, data sovereignty, and freedom from corporate capture.',
     type: 'website',
     locale: 'en_US',
   },
