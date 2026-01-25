@@ -39,9 +39,21 @@ export default function SergioPage() {
                 Sergio
               </h1>
               
-              <p className="text-2xl md:text-3xl text-gold-400 font-medium mb-12 leading-relaxed">
+              <p className="text-2xl md:text-3xl text-gold-400 font-medium mb-8 leading-relaxed">
                 Enterprise field service management built by tradespeople, for tradespeople.
               </p>
+
+              <a
+                href="https://getsergio.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold transition-colors duration-300"
+              >
+                Visit Sergio
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
             </motion.div>
 
             <motion.div
