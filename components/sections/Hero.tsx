@@ -117,7 +117,7 @@ export default function Hero() {
             href="#ventures"
             className="group relative px-8 py-4 bg-gradient-to-r from-gold-400 to-gold-600 text-navy-900 font-bold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-gold-500/50"
           >
-            <span className="relative z-10">Explore Our Ventures</span>
+            <span className="relative z-10">See What We&apos;re Building</span>
             <div className="absolute inset-0 bg-gradient-to-r from-gold-500 to-gold-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </a>
 
