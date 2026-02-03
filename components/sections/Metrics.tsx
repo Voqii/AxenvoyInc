@@ -7,12 +7,12 @@ import type { Metric } from '@/types'
 const metrics: Metric[] = [
   {
     id: '1',
-    value: '4',
-    label: 'Active Companies',
+    value: '5',
+    label: 'Active Projects',
   },
   {
     id: '2',
-    value: '6',
+    value: '5',
     label: 'Industries',
   },
   {
