@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import Link from 'next/link'
 import type { Subsidiary } from '@/types'
 
@@ -32,12 +33,24 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
         </div>
 
         <div className="relative z-10">
-          <div 
-            className="mb-4 inline-flex items-center justify-center w-16 h-16 rounded-xl text-2xl font-bold text-white transition-transform duration-300 group-hover:scale-110"
-            style={{ backgroundColor: subsidiary.color }}
-          >
-            {subsidiary.logo}
-          </div>
+          {subsidiary.logoImage ? (
+            <div className="mb-4 inline-flex items-center justify-center w-16 h-16 rounded-xl overflow-hidden transition-transform duration-300 group-hover:scale-110">
+              <Image
+                src={subsidiary.logoImage}
+                alt={`${subsidiary.name} logo`}
+                width={64}
+                height={64}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ) : (
+            <div
+              className="mb-4 inline-flex items-center justify-center w-16 h-16 rounded-xl text-2xl font-bold text-white transition-transform duration-300 group-hover:scale-110"
+              style={{ backgroundColor: subsidiary.color }}
+            >
+              {subsidiary.logo}
+            </div>
+          )}
           
           <h3 className="text-2xl font-display font-bold text-navy-900 dark:text-white mb-2 group-hover:text-gold-600 transition-colors duration-300">
             {subsidiary.name}

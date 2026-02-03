@@ -5,6 +5,7 @@ export interface Subsidiary {
   industry: string
   description: string
   logo: string
+  logoImage?: string
   color: string
   link?: string | null
 }
