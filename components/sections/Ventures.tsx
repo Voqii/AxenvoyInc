@@ -36,7 +36,7 @@ const subsidiaries: Subsidiary[] = [
     logo: '✏️',
     logoImage: '/logos/marker.png',
     color: '#4a5568',
-    link: '/privacy/marker',
+    link: '/ventures/marker',
   },
   {
     id: '4',

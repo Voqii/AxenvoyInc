@@ -58,6 +58,7 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-3">
               <li><a href="#ventures" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">What We&apos;re Building</a></li>
+              <li><a href="/first-principles" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">First Principles</a></li>
               <li><a href="/about" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">About Us</a></li>
               <li><a href="/careers" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Careers</a></li>
             </ul>
