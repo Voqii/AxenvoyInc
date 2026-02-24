@@ -5,7 +5,7 @@ import Link from 'next/link'
 
 export default function MarkerPrivacyPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
+    <main className="min-h-screen pt-16 bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#B91C1C11_1px,transparent_1px),linear-gradient(to_bottom,#B91C1C11_1px,transparent_1px)] bg-[size:4rem_4rem]" />
 
       <div className="relative container mx-auto px-6 py-20">
@@ -16,7 +16,7 @@ export default function MarkerPrivacyPage() {
         >
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-navy-300 hover:text-gold-400 transition-colors duration-300 mb-12"
+            className="inline-flex items-center gap-2 text-navy-300 hover:text-ember-400 transition-colors duration-300 mb-12"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
@@ -34,7 +34,7 @@ export default function MarkerPrivacyPage() {
               <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">
                 #Marker Privacy Policy
               </h1>
-              <p className="text-xl text-gold-400">
+              <p className="text-xl text-ember-400">
                 A markdown renderer, not a data collector.
               </p>
             </motion.div>
@@ -78,7 +78,7 @@ export default function MarkerPrivacyPage() {
                   #Marker makes <strong className="text-white">one type of network request</strong>: loading images referenced in your markdown files.
                 </p>
                 <p className="text-slate-200 leading-relaxed mb-4">
-                  When your document contains an image link (e.g. <code className="text-gold-400 bg-navy-700/50 px-2 py-0.5 rounded">![photo](https://example.com/image.png)</code>), the app fetches that image to display it inline. These requests go directly to whatever server hosts the image—we never see or proxy them.
+                  When your document contains an image link (e.g. <code className="text-ember-400 bg-navy-700/50 px-2 py-0.5 rounded">![photo](https://example.com/image.png)</code>), the app fetches that image to display it inline. These requests go directly to whatever server hosts the image—we never see or proxy them.
                 </p>
                 <p className="text-slate-200 leading-relaxed mb-4">
                   This means:
@@ -113,7 +113,7 @@ export default function MarkerPrivacyPage() {
                   Questions about this policy:
                 </p>
                 <p className="text-slate-200 leading-relaxed">
-                  <a href="mailto:hello@axenvoy.com" className="text-gold-400 hover:text-gold-300 transition-colors">
+                  <a href="mailto:hello@axenvoy.com" className="text-ember-400 hover:text-ember-300 transition-colors">
                     hello@axenvoy.com
                   </a>
                 </p>

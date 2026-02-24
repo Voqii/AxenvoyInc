@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, Space_Grotesk } from 'next/font/google'
 import './globals.css'
+import Navigation from '@/components/sections/Navigation'
 import CookieBanner from '@/components/ui/CookieBanner'
 
 const inter = Inter({
@@ -39,7 +40,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased bg-navy-900 text-white`}>
+        <Navigation />
         {children}
         <CookieBanner />
       </body>

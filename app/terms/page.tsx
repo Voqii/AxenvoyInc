@@ -5,7 +5,7 @@ import Link from 'next/link'
 
 export default function TermsPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
+    <main className="min-h-screen pt-16 bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#B91C1C11_1px,transparent_1px),linear-gradient(to_bottom,#B91C1C11_1px,transparent_1px)] bg-[size:4rem_4rem]" />
 
       <div className="relative container mx-auto px-6 py-20">
@@ -16,7 +16,7 @@ export default function TermsPage() {
         >
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-navy-300 hover:text-gold-400 transition-colors duration-300 mb-12"
+            className="inline-flex items-center gap-2 text-navy-300 hover:text-ember-400 transition-colors duration-300 mb-12"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
@@ -34,7 +34,7 @@ export default function TermsPage() {
               <h1 className="text-5xl md:text-6xl font-display font-bold text-white mb-6">
                 Terms of Service
               </h1>
-              <p className="text-xl text-gold-400">
+              <p className="text-xl text-ember-400">
                 The terms governing your use of this website.
               </p>
             </motion.div>
@@ -132,7 +132,7 @@ export default function TermsPage() {
                   For questions about these Terms of Service, please contact us at:
                 </p>
                 <p className="text-slate-200 leading-relaxed">
-                  <a href="mailto:hello@axenvoy.com" className="text-gold-400 hover:text-gold-300 transition-colors">
+                  <a href="mailto:hello@axenvoy.com" className="text-ember-400 hover:text-ember-300 transition-colors">
                     hello@axenvoy.com
                   </a>
                 </p>

@@ -34,22 +34,16 @@ export default function MetricCounter({ metric, index }: MetricCounterProps) {
       ref={ref}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, delay: index * 0.2 }}
+      transition={{ duration: 0.6, delay: index * 0.15 }}
       viewport={{ once: true }}
-      className="text-center"
     >
-      <div className="relative inline-block">
-        <motion.div 
-          className="text-5xl md:text-6xl lg:text-7xl font-display font-bold bg-gradient-to-br from-gold-400 via-gold-500 to-gold-600 bg-clip-text text-transparent"
-        >
-          {metric.prefix}
-          <motion.span>{displayValue}</motion.span>
-          {metric.suffix}
-        </motion.div>
-        <div className="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent" />
+      <div className="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white">
+        {metric.prefix}
+        <motion.span>{displayValue}</motion.span>
+        {metric.suffix}
       </div>
-      
-      <p className="mt-4 text-lg text-navy-300 font-medium">
+
+      <p className="mt-2 text-xs uppercase tracking-widest text-navy-300 font-medium">
         {metric.label}
       </p>
     </motion.div>

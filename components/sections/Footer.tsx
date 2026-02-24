@@ -7,8 +7,6 @@ export default function Footer() {
 
   return (
     <footer id="contact" className="relative bg-navy-950 text-white">
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#f8c90d08_1px,transparent_1px),linear-gradient(to_bottom,#f8c90d08_1px,transparent_1px)] bg-[size:4rem_4rem]" />
-      
       <div className="relative container mx-auto px-6 py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <motion.div
@@ -17,29 +15,29 @@ export default function Footer() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-2xl font-display font-bold mb-4 bg-gradient-to-r from-gold-400 to-gold-600 bg-clip-text text-transparent">
+            <h3 className="text-2xl font-display font-bold mb-4 text-ember-500">
               Axenvoy
             </h3>
-            <p className="text-navy-300 leading-relaxed mb-6">
+            <p className="text-navy-200 leading-relaxed mb-6">
               A portfolio of innovative companies built on excellence, craftsmanship, and systematic growth.
             </p>
             <div className="flex gap-4">
-              <a 
-                href="https://www.linkedin.com/in/cody-lepine-19222b38a/" 
+              <a
+                href="https://www.linkedin.com/in/cody-lepine-19222b38a/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 flex items-center justify-center rounded-full bg-navy-800 hover:bg-gold-500 transition-colors duration-300"
+                className="w-10 h-10 flex items-center justify-center rounded-full bg-navy-800 hover:bg-ember-500 transition-colors duration-300"
                 aria-label="LinkedIn"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                 </svg>
               </a>
-              <a 
-                href="https://github.com/Voqii" 
+              <a
+                href="https://github.com/Voqii"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 flex items-center justify-center rounded-full bg-navy-800 hover:bg-gold-500 transition-colors duration-300"
+                className="w-10 h-10 flex items-center justify-center rounded-full bg-navy-800 hover:bg-ember-500 transition-colors duration-300"
                 aria-label="GitHub"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -57,10 +55,10 @@ export default function Footer() {
           >
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-3">
-              <li><a href="#ventures" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">What We&apos;re Building</a></li>
-              <li><a href="/first-principles" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">First Principles</a></li>
-              <li><a href="/about" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">About Us</a></li>
-              <li><a href="/careers" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Careers</a></li>
+              <li><a href="#ventures" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">What We&apos;re Building</a></li>
+              <li><a href="/first-principles" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">First Principles</a></li>
+              <li><a href="/about" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">About Us</a></li>
+              <li><a href="/careers" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">Careers</a></li>
             </ul>
           </motion.div>
 
@@ -72,9 +70,9 @@ export default function Footer() {
           >
             <h4 className="text-lg font-semibold mb-4">Legal</h4>
             <ul className="space-y-3">
-              <li><a href="/privacy" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Privacy Policy</a></li>
-              <li><a href="/terms" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Terms of Service</a></li>
-              <li><a href="/cookies" className="text-navy-300 hover:text-gold-400 transition-colors duration-300">Cookie Policy</a></li>
+              <li><a href="/privacy" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">Privacy Policy</a></li>
+              <li><a href="/terms" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">Terms of Service</a></li>
+              <li><a href="/cookies" className="text-navy-200 hover:text-ember-400 transition-colors duration-300">Cookie Policy</a></li>
             </ul>
           </motion.div>
 
@@ -85,7 +83,7 @@ export default function Footer() {
             viewport={{ once: true }}
           >
             <h4 className="text-lg font-semibold mb-4">Contact</h4>
-            <ul className="space-y-3 text-navy-300">
+            <ul className="space-y-3 text-navy-200">
               <li className="flex items-start gap-2">
                 <svg className="w-5 h-5 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -97,7 +95,7 @@ export default function Footer() {
                 <svg className="w-5 h-5 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <a href="mailto:hello@axenvoy.com" className="hover:text-gold-400 transition-colors duration-300">
+                <a href="mailto:hello@axenvoy.com" className="hover:text-ember-400 transition-colors duration-300">
                   hello@axenvoy.com
                 </a>
               </li>
@@ -113,13 +111,13 @@ export default function Footer() {
           className="pt-8 border-t border-navy-800"
         >
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-navy-400 text-sm">
-              © {currentYear} Axenvoy. All rights reserved.
+            <p className="text-navy-300 text-sm">
+              &copy; {currentYear} Axenvoy. All rights reserved.
             </p>
             <div className="flex gap-6 text-sm">
-              <a href="/privacy" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Privacy</a>
-              <a href="/terms" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Terms</a>
-              <a href="/cookies" className="text-navy-400 hover:text-gold-400 transition-colors duration-300">Cookies</a>
+              <a href="/privacy" className="text-navy-300 hover:text-ember-400 transition-colors duration-300">Privacy</a>
+              <a href="/terms" className="text-navy-300 hover:text-ember-400 transition-colors duration-300">Terms</a>
+              <a href="/cookies" className="text-navy-300 hover:text-ember-400 transition-colors duration-300">Cookies</a>
             </div>
           </div>
         </motion.div>

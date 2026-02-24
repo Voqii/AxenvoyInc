@@ -20,7 +20,7 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
       className="group relative"
     >
       <div 
-        className="relative h-full overflow-hidden rounded-2xl border border-navy-200 dark:border-navy-700 bg-white dark:bg-navy-800 p-8 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02] hover:border-gold-500"
+        className="relative h-full overflow-hidden rounded-2xl border border-navy-200 dark:border-navy-700 bg-white dark:bg-navy-800 p-8 transition-all duration-300 hover:shadow-2xl hover:scale-[1.02] hover:border-ember-500"
         style={{
           background: `linear-gradient(135deg, ${subsidiary.color}08 0%, transparent 100%)`
         }}
@@ -52,7 +52,7 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
             </div>
           )}
           
-          <h3 className="text-2xl font-display font-bold text-navy-900 dark:text-white mb-2 group-hover:text-gold-600 transition-colors duration-300">
+          <h3 className="text-2xl font-display font-bold text-navy-900 dark:text-white mb-2 group-hover:text-ember-600 transition-colors duration-300">
             {subsidiary.name}
           </h3>
           
@@ -74,7 +74,7 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
             subsidiary.link.startsWith('/') ? (
               <Link 
                 href={subsidiary.link}
-                className="mt-6 flex items-center text-gold-600 dark:text-gold-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300"
+                className="mt-6 flex items-center text-ember-600 dark:text-ember-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300"
               >
                 Learn More
                 <svg 
@@ -96,7 +96,7 @@ export default function SubsidiaryCard({ subsidiary, index }: SubsidiaryCardProp
                 href={subsidiary.link} 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 flex items-center text-gold-600 dark:text-gold-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300"
+                className="mt-6 flex items-center text-ember-600 dark:text-ember-500 font-medium text-sm group-hover:translate-x-2 transition-transform duration-300"
               >
                 Explore
                 <svg 

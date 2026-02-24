@@ -1,8 +1,8 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import Image from 'next/image'
-import Link from 'next/link'
+import { useRef } from 'react'
 
 const principles = [
   {
@@ -67,111 +67,112 @@ const principles = [
   },
 ]
 
+function Principle({ principle, index }: { principle: typeof principles[0]; index: number }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const isInView = useInView(ref, { amount: 0.4 })
+
+  return (
+    <div ref={ref} className="relative py-12 md:py-16">
+      {/* Watermark numeral */}
+      <div className="absolute -left-4 md:left-0 top-8 text-[8rem] md:text-[12rem] font-display font-bold text-white/[0.06] leading-none select-none pointer-events-none">
+        {principle.numeral}
+      </div>
+
+      <div
+        className="relative transition-opacity duration-700"
+        style={{ opacity: isInView ? 1 : 0.3 }}
+      >
+        <div className="flex items-baseline gap-4 mb-4">
+          <span className="text-xs font-mono text-ember-500/70 tracking-widest flex-shrink-0">
+            {principle.numeral}
+          </span>
+          <h2 className="text-xl md:text-2xl font-display font-bold text-white">
+            {principle.title}
+          </h2>
+        </div>
+        <p className="text-slate-200 leading-[1.8] pl-0 md:pl-10 max-w-3xl">
+          {principle.body}
+        </p>
+      </div>
+    </div>
+  )
+}
+
 export default function FirstPrinciplesPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-navy-900 via-navy-800 to-navy-900">
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#B91C1C11_1px,transparent_1px),linear-gradient(to_bottom,#B91C1C11_1px,transparent_1px)] bg-[size:4rem_4rem]" />
+    <main className="min-h-screen pt-16 bg-navy-900">
+      {/* Hero band */}
+      <div className="bg-navy-800">
+        <div className="container mx-auto px-6 py-16 md:py-24">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <h1
+              className="font-display font-bold text-white leading-[0.9] mb-8"
+              style={{ fontSize: 'clamp(3rem, 8vw, 7rem)' }}
+            >
+              First
+              <br />
+              <span className="text-ember-500">Principles</span>
+            </h1>
+            <div className="max-w-2xl space-y-4 text-lg text-slate-200 leading-relaxed">
+              <p>
+                This is not a mission statement. Mission statements are written to sound good in pitch decks and get forgotten by the people who approved them.
+              </p>
+              <p>
+                These are the convictions Axenvoy was founded on. They are not aspirational. They are operational. Every product we build, every price we set, every decision we make is measured against them. If we ever violate one, this document is how you hold us accountable.
+              </p>
+            </div>
+          </motion.div>
+        </div>
+      </div>
 
-      <div className="relative container mx-auto px-6 py-20">
+      {/* Principles */}
+      <div className="container mx-auto px-6">
+        <div className="max-w-4xl divide-y divide-white/5">
+          {principles.map((principle, index) => (
+            <Principle key={principle.numeral} principle={principle} index={index} />
+          ))}
+        </div>
+
+        {/* Closing section */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="max-w-4xl py-16 md:py-20 border-t border-white/5"
         >
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-navy-300 hover:text-gold-400 transition-colors duration-300 mb-12"
-          >
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            Back to Home
-          </Link>
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-8">
+            What We Build Toward
+          </h2>
+          <div className="space-y-4 text-lg text-slate-200 leading-relaxed">
+            <p>
+              Axenvoy is not a charity. It is a company that makes products, charges for them, and intends to be profitable. But profit is the mechanism, not the mission.
+            </p>
+            <p>
+              The money this company generates will be directed &mdash; deliberately, systematically, and permanently &mdash; toward the people and institutions that hold communities together. Toward shelter for those who&apos;ve lost their own. Toward the people who educate the next generation of doctors, engineers, and tradespeople. Toward the families choosing between groceries and rent. Toward libraries, clinics, and the quiet infrastructure that no one funds because it doesn&apos;t generate returns.
+            </p>
+            <p>
+              We will not publicize every dollar we give. We will not film it. We will not turn generosity into a marketing strategy. The work either matters enough to do quietly, or it doesn&apos;t matter at all.
+            </p>
+            <p className="text-ember-500 font-medium">
+              This is not a pledge we&apos;ll fulfill when we&apos;re big enough. It is the reason we intend to get there.
+            </p>
+          </div>
 
-          <div className="max-w-3xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="mb-16"
-            >
-              <h1 className="text-5xl md:text-7xl font-display font-bold text-white mb-8">
-                First Principles
-              </h1>
-              <div className="space-y-4 text-lg text-slate-200 leading-relaxed">
-                <p>
-                  This is not a mission statement. Mission statements are written to sound good in pitch decks and get forgotten by the people who approved them.
-                </p>
-                <p>
-                  These are the convictions Axenvoy was founded on. They are not aspirational. They are operational. Every product we build, every price we set, every decision we make is measured against them. If we ever violate one, this document is how you hold us accountable.
-                </p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              className="space-y-12"
-            >
-              {principles.map((principle, index) => (
-                <motion.section
-                  key={principle.numeral}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 0.5 + index * 0.05 }}
-                >
-                  <div className="flex items-baseline gap-4 mb-3">
-                    <span className="text-gold-500/40 font-display font-bold text-sm tracking-widest">
-                      {principle.numeral}
-                    </span>
-                    <h2 className="text-2xl font-display font-bold text-white">
-                      {principle.title}
-                    </h2>
-                  </div>
-                  <p className="text-slate-200 leading-relaxed pl-10">
-                    {principle.body}
-                  </p>
-                </motion.section>
-              ))}
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 1.1 }}
-              className="mt-20 pt-12 border-t border-navy-700"
-            >
-              <h2 className="text-3xl font-display font-bold text-white mb-8">
-                What We Build Toward
-              </h2>
-              <div className="space-y-4 text-lg text-slate-200 leading-relaxed">
-                <p>
-                  Axenvoy is not a charity. It is a company that makes products, charges for them, and intends to be profitable. But profit is the mechanism, not the mission.
-                </p>
-                <p>
-                  The money this company generates will be directed &mdash; deliberately, systematically, and permanently &mdash; toward the people and institutions that hold communities together. Toward shelter for those who&apos;ve lost their own. Toward the people who educate the next generation of doctors, engineers, and tradespeople. Toward the families choosing between groceries and rent. Toward libraries, clinics, and the quiet infrastructure that no one funds because it doesn&apos;t generate returns.
-                </p>
-                <p>
-                  We will not publicize every dollar we give. We will not film it. We will not turn generosity into a marketing strategy. The work either matters enough to do quietly, or it doesn&apos;t matter at all.
-                </p>
-                <p className="text-gold-400 font-medium">
-                  This is not a pledge we&apos;ll fulfill when we&apos;re big enough. It is the reason we intend to get there.
-                </p>
-              </div>
-
-              <div className="mt-12 flex justify-end">
-                <div className="w-48 text-white/30">
-                  <Image
-                    src="/signature.svg"
-                    alt=""
-                    width={192}
-                    height={71}
-                    className="w-full h-auto invert opacity-30"
-                  />
-                </div>
-              </div>
-            </motion.div>
+          <div className="mt-12 flex justify-end">
+            <div className="w-48 text-white/30">
+              <Image
+                src="/signature.svg"
+                alt=""
+                width={192}
+                height={71}
+                className="w-full h-auto invert opacity-30"
+              />
+            </div>
           </div>
         </motion.div>
       </div>
